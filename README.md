@@ -29,4 +29,5 @@ javac -encoding UTF-8 -cp "Lib\*" -d out Src\db\*.java Src\model\*.java Src\serv
 java -cp "out;Lib\*" ui.HotelReservationGUI
 ```
 ## Screenshot
-![Hotel Reservation System](screenshot.png)
+![Hotel Reservation System](Reservationhotel.png)
+[Reservations List](Reservationhotels.png)
