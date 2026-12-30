@@ -27,3 +27,6 @@ Open a terminal (CMD) in the project root folder and run:
 ```cmd
 javac -encoding UTF-8 -cp "Lib\*" -d out Src\db\*.java Src\model\*.java Src\service\*.java Src\dao\*.java Src\ui\*.java
 java -cp "out;Lib\*" ui.HotelReservationGUI
+```
+## Screenshot
+![Hotel Reservation System](screenshot.png)
